@@ -1,0 +1,25 @@
+# Local-only — not part of this repository
+Medic/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Build / IDE
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
